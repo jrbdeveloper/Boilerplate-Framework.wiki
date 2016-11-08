@@ -1,1 +1,1 @@
-Welcome to the framework wiki!
+[Framework Architecture](Framework Architecture)
